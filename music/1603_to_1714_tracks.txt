@@ -1,0 +1,1271 @@
+#Song's of Empire - England
+song = {
+    name = "All_the_Blue_Bonnets_Over_the_Border"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Bonnie_Dundee_new"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Cock_o_the_North"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Consort_of_Four_Parts"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Consort_of_Four_Parts_II"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Consort_Set_for_Six_Viols"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Dido_and_Aeneas_Overture"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Draw_on_Sweet_Night"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Drop_Drop_Slow_Tears"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Fantasia"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Fantasia_Suite"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "For_Several_Friends"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Funeral_of_Queen_Mary"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Galiardia_and_Variatio"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Gently_the_Fragrance"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Ground"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Hard_Times_Come_Again_No_More"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1776
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1607 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1607
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Hear_my_Prayer"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Heres_a_Health_unto_His_Majesty_w_lyrics"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "King_Williams_March"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Melt_Earth_to_Sea"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Music_for_a_while"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Pieces_for_two_lutes"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Psyche"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Remember_O_thou_Man"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Rondeau"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Scarborough_Fair"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Suite"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Symphony"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Higland_Laddie_Black_Bear"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Scotland_the_Brave_new"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "The_Fairy_Queen"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "The_Flat_Consort_for_my_cousin_Kemble"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "The_Gael_I"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "The_Harp_That_Once_Through_Taras_Halls_new"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "The_Prince_Of_Denmark"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "The_Silver_Swanne"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "The_Tempest"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "The_Tempest_Suite"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "The_White_Cockade_new"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Thou_Knowest_Lord_The_Secret_of_Our_Heart"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "Trumpet_Voluntary"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "We_Brought_Nothing_Into_This_World"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "What_Power_Art_Thou"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "When_David_Heard"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "When_I_Am_Laid_in_Earth"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+song = {
+    name = "When_the_King_enjoys_his_own_again"
+    
+    chance = {
+	    modifier = {
+            factor = 0
+            is_year = 1714
+        }
+		modifier = {
+			factor = 0
+			NOT = { is_year = 1603 }
+		}
+		modifier = {
+			factor = 2
+			is_year = 1603
+		}
+        modifier = {
+            factor = 0
+            NOT = { primary_culture = english }
+        }
+        modifier = {
+            factor = 2 
+            primary_culture = english
+        }
+    }
+}
+
+############
