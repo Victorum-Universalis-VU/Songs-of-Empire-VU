@@ -1,0 +1,906 @@
+#1444 to 1603
+music = {
+	name = "maintheme"
+	file = "maintheme.ogg"
+}
+
+music = {
+	name = "Pavana_El_Todesco"
+	file = "Pavana_El_Todesco.ogg"
+}
+
+music = {
+	name = "vocantus"
+	file = "vocantus.ogg"
+}
+
+music = {
+	name = "If_Love_Now"
+	file = "If_Love_Now.ogg"
+}
+
+music = {
+	name = "Pavan"
+	file = "Pavan.ogg"
+}
+
+music = {
+	name = "Lord_Wolobies_Welcome_Home"
+	file = "Lord_Wolobies_Welcome_Home.ogg"
+}
+
+music = {
+	name = "Coronation_Banquet"
+	file = "Coronation_Banquet.ogg"
+}
+
+music = {
+	name = "Pastime_With_Good_Company"
+	file = "Pastime_With_Good_Company.ogg"
+}
+
+music = {
+	name = "Oh_Lusty_May"
+	file = "Oh_Lusty_May.ogg"
+}
+
+music = {
+	name = "En_Vray_Amoure"
+	file = "En_Vray_Amoure.ogg"
+}
+
+music = {
+	name = "Renaissance_Song_and_Dance_I"
+	file = "Renaissance_Song_and_Dance_I.ogg"
+}
+
+music = {
+	name = "Renaissance_Song_and_Dance_II"
+	file = "Renaissance_Song_and_Dance_II.ogg"
+}
+
+music = {
+	name = "Renaissance_Song_and_Dance_III"
+	file = "Renaissance_Song_and_Dance_III.ogg"
+}
+
+music = {
+	name = "Renaissance_Song_and_Dance_IV"
+	file = "Renaissance_Song_and_Dance_IV.ogg"
+}
+
+music = {
+	name = "Propinan_de_Melyor"
+	file = "Propinan_de_Melyor.ogg"
+}
+
+music = {
+	name = "Pavana_de_Alexandre"
+	file = "Pavana_de_Alexandre.ogg"
+}
+
+music = {
+	name = "Bransle_Gay_and_Bransle_de_Montirande"
+	file = "Bransle_Gay_and_Bransle_de_Montirande.ogg"
+}
+
+music = {
+	name = "Bransle_de_la_Torche"
+	file = "Bransle_de_la_Torche.ogg"
+}
+
+music = {
+	name = "Dolce_Amoroso_Focho"
+	file = "Dolce_Amoroso_Focho.ogg"
+}
+
+music = {
+	name = "L_Amor_Dona_Ch_lo_Te_Porto"
+	file = "L_Amor_Dona_Ch_lo_Te_Porto.ogg"
+}
+
+music = {
+	name = "Weepe_You_More_Sad_Fountaines"
+	file = "Weepe_You_More_Sad_Fountaines.ogg"
+}
+
+music = {
+	name = "La_Rosignall"
+	file = "La_Rosignall.ogg"
+}
+
+music = {
+	name = "Allemana_D_Amor"
+	file = "Allemana_D_Amor.ogg"
+}
+
+music = {
+	name = "Allemande"
+	file = "Allemande.ogg"
+}
+
+music = {
+	name = "Brandeberges"
+	file = "Brandeberges.ogg"
+}
+
+music = {
+	name = "Browning_My_Dear"
+	file = "Browning_My_Dear.ogg"
+}
+
+music = {
+	name = "Dance_V"
+	file = "Dance_V.ogg"
+}
+
+music = {
+	name = "Dance_VI"
+	file = "Dance_VI.ogg"
+}
+
+music = {
+	name = "Desperada"
+	file = "Desperada.ogg"
+}
+
+music = {
+	name = "Gallyard_I"
+	file = "Gallyard_I.ogg"
+}
+
+music = {
+	name = "Gallyard_IV"
+	file = "Gallyard_IV.ogg"
+}
+
+music = {
+	name = "In_Nomine"
+	file = "In_Nomine.ogg"
+}
+
+music = {
+	name = "La_Represa"
+	file = "La_Represa.ogg"
+}
+
+music = {
+	name = "O_Mater_Mundi"
+	file = "O_Mater_Mundi.ogg"
+}
+
+music = {
+	name = "Pavana_I"
+	file = "Pavana_I.ogg"
+}
+
+music = {
+	name = "Pavana_II"
+	file = "Pavana_II.ogg"
+}
+
+music = {
+	name = "Pavin_of_Albarti"
+	file = "Pavin_of_Albarti.ogg"
+}
+
+music = {
+	name = "Quemadmodum"
+	file = "Quemadmodum.ogg"
+}
+
+music = {
+	name = "Ronda"
+	file = "Ronda.ogg"
+}
+
+music = {
+	name = "Sei_Soprani"
+	file = "Sei_Soprani.ogg"
+}
+
+music = {
+	name = "The_Song_Called_Trumpets"
+	file = "The_Song_Called_Trumpets.ogg"
+}
+
+#1603 to 1714
+
+music = {
+	name = "All_the_Blue_Bonnets_Over_the_Border"
+	file = "All_the_Blue_Bonnets_Over_the_Border.ogg"
+}
+
+music = {
+	name = "Bonnie_Dundee_new"
+	file = "Bonnie_Dundee_new.ogg"
+}
+
+music = {
+	name = "Cock_o_the_North"
+	file = "Cock_o_the_North.ogg"
+}
+
+music = {
+	name = "Consort_of_Four_Parts"
+	file = "Consort_of_Four_Parts.ogg"
+}
+
+music = {
+	name = "Consort_of_Four_Parts_II"
+	file = "Consort_of_Four_Parts_II.ogg"
+}
+
+music = {
+	name = "Consort_Set_for_Six_Viols"
+	file = "Consort_Set_for_Six_Viols.ogg"
+}
+
+music = {
+	name = "Dido_and_Aeneas_Overture"
+	file = "Dido_and_Aeneas_Overture.ogg"
+}
+
+music = {
+	name = "Draw_on_Sweet_Night"
+	file = "Draw_on_Sweet_Night.ogg"
+}
+
+music = {
+	name = "Drop_Drop_Slow_Tears"
+	file = "Drop_Drop_Slow_Tears.ogg"
+}
+
+music = {
+	name = "Fantasia"
+	file = "Fantasia.ogg"
+}
+
+music = {
+	name = "Fantasia_Suite"
+	file = "Fantasia_Suite.ogg"
+}
+
+music = {
+	name = "For_Several_Friends"
+	file = "For_Several_Friends.ogg"
+}
+
+music = {
+	name = "Funeral_of_Queen_Mary"
+	file = "Funeral_of_Queen_Mary.ogg"
+}
+
+music = {
+	name = "Galiardia_and_Variatio"
+	file = "Galiardia_and_Variatio.ogg"
+}
+
+music = {
+	name = "Gently_the_Fragrance"
+	file = "Gently_the_Fragrance.ogg"
+}
+
+music = {
+	name = "Ground"
+	file = "Ground.ogg"
+}
+
+music = {
+	name = "Hard_Times_Come_Again_No_More"
+	file = "Hard_Times_Come_Again_No_More.ogg"
+}
+
+music = {
+	name = "Hear_my_Prayer"
+	file = "Hear_my_Prayer.ogg"
+}
+
+music = {
+	name = "Scotland_the_Brave_new"
+	file = "Scotland_the_Brave_new.ogg"
+}
+
+music = {
+	name = "King_Williams_March"
+	file = "King_Williams_March.ogg"
+}
+
+music = {
+	name = "Melt_Earth_to_Sea"
+	file = "Melt_Earth_to_Sea.ogg"
+}
+
+music = {
+	name = "Music_for_a_while"
+	file = "Music_for_a_while.ogg"
+}
+
+music = {
+	name = "O_God_Our_Help_in_Ages_Past"
+	file = "O_God_Our_Help_in_Ages_Past.ogg"
+}
+
+music = {
+	name = "Pieces_for_two_lutes"
+	file = "Pieces_for_two_lutes.ogg"
+}
+
+music = {
+	name = "Psyche"
+	file = "Psyche.ogg"
+}
+
+music = {
+	name = "Remember_O_thou_Man"
+	file = "Remember_O_thou_Man.ogg"
+}
+
+music = {
+	name = "Rondeau"
+	file = "Rondeau.ogg"
+}
+
+music = {
+	name = "Scarborough_Fair"
+	file = "Scarborough_Fair.ogg"
+}
+
+music = {
+	name = "Suite"
+	file = "Suite.ogg"
+}
+
+music = {
+	name = "Symphony"
+	file = "Symphony.ogg"
+}
+
+music = {
+	name = "The_Fairy_Queen"
+	file = "The_Fairy_Queen.ogg"
+}
+
+music = {
+	name = "The_Flat_Consort_for_my_cousin_Kemble"
+	file = "The_Flat_Consort_for_my_cousin_Kemble.ogg"
+}
+
+music = {
+	name = "The_Harp_That_Once_Through_Taras_Halls_new"
+	file = "The_Harp_That_Once_Through_Taras_Halls_new.ogg"
+}
+
+music = {
+	name = "The_Prince_Of_Denmark"
+	file = "The_Prince_Of_Denmark.ogg"
+}
+
+music = {
+	name = "The_Silver_Swanne"
+	file = "The_Silver_Swanne.ogg"
+}
+
+music = {
+	name = "The_Tempest"
+	file = "The_Tempest.ogg"
+}
+
+music = {
+	name = "The_Tempest_Suite"
+	file = "The_Tempest_Suite.ogg"
+}
+
+music = {
+	name = "The_White_Cockade_new"
+	file = "The_White_Cockade_new.ogg"
+}
+
+music = {
+	name = "Thou_Knowest_Lord_The_Secret_of_Our_Heart"
+	file = "Thou_Knowest_Lord_The_Secret_of_Our_Heart.ogg"
+}
+
+music = {
+	name = "Trumpet_Voluntary"
+	file = "Trumpet_Voluntary.ogg"
+}
+
+music = {
+	name = "We_Brought_Nothing_Into_This_World"
+	file = "We_Brought_Nothing_Into_This_World.ogg"
+}
+
+music = {
+	name = "What_Power_Art_Thou"
+	file = "What_Power_Art_Thou.ogg"
+}
+
+music = {
+	name = "When_David_Heard"
+	file = "When_David_Heard.ogg"
+}
+
+music = {
+	name = "When_I_Am_Laid_in_Earth"
+	file = "When_I_Am_Laid_in_Earth.ogg"
+}
+
+music = {
+	name = "When_the_King_enjoys_his_own_again"
+	file = "When_the_King_enjoys_his_own_again.ogg"
+}
+
+#1714 to 1801
+
+music = {
+	name = "Allegro_II"
+	file = "Allegro_II.ogg"
+}
+
+music = {
+	name = "Allegro_Moderato"
+	file = "Allegro_Moderato.ogg"
+}
+
+music = {
+	name = "Andante"
+	file = "Andante.ogg"
+}
+
+music = {
+	name = "Andante_Larghetto"
+	file = "Andante_Larghetto.ogg"
+}
+
+music = {
+	name = "Arise"
+	file = "Arise.ogg"
+}
+
+music = {
+	name = "Artaxerxes_Overture"
+	file = "Artaxerxes_Overture.ogg"
+}
+
+music = {
+	name = "Christ_The_Lord_is_Risen_Today"
+	file = "Christ_The_Lord_is_Risen_Today.ogg"
+}
+
+music = {
+	name = "Earl_of_Douglas_Lament"
+	file = "Earl_of_Douglas_Lament.ogg"
+}
+
+music = {
+	name = "God_Save_the_King_18th_Century_Instrumental"
+	file = "God_Save_the_King_18th_Century_Instrumental.ogg"
+}
+
+music = {
+	name = "Largo_I"
+	file = "Largo_I.ogg"
+}
+
+music = {
+	name = "Lilliburlero"
+	file = "Lilliburlero.ogg"
+}
+
+music = {
+	name = "Lo_He_Comes_With_Clouds_Descending"
+	file = "Lo_He_Comes_With_Clouds_Descending.ogg"
+}
+
+music = {
+	name = "March_from_An_Occasional_Oratorio"
+	file = "March_from_An_Occasional_Oratorio.ogg"
+}
+
+music = {
+	name = "New_Year_Ode_Allegro_I"
+	file = "New_Year_Ode_Allegro_I.ogg"
+}
+
+music = {
+	name = "Non_Nobis_Domine"
+	file = "Non_Nobis_Domine.ogg"
+}
+
+music = {
+	name = "O_bid_your_faithful_Ariel_fly"
+	file = "O_bid_your_faithful_Ariel_fly.ogg"
+}
+
+music = {
+	name = "Over_the_hills_and_far_away"
+	file = "Over_the_hills_and_far_away.ogg"
+}
+
+music = {
+	name = "Overture_to_the_Duenna"
+	file = "Overture_to_the_Duenna.ogg"
+}
+
+music = {
+	name = "Overture_to_the_Duenna_Adagio"
+	file = "Overture_to_the_Duenna_Adagio.ogg"
+}
+
+music = {
+	name = "Overture_to_The_Duenna_Rondeau"
+	file = "Overture_to_The_Duenna_Rondeau.ogg"
+}
+
+music = {
+	name = "Rejoicing"
+	file = "Rejoicing.ogg"
+}
+
+music = {
+	name = "Royal_Fireworks_Overture"
+	file = "Royal_Fireworks_Overture.ogg"
+}
+
+music = {
+	name = "Rule_Britannia"
+	file = "Rule_Britannia.ogg"
+}
+
+music = {
+	name = "Saul_Dead_March"
+	file = "Saul_Dead_March.ogg"
+}
+
+music = {
+	name = "Scotland_the_Brave_Georgian"
+	file = "Scotland_the_Brave_Georgian.ogg"
+}
+
+music = {
+	name = "The_Campbells_Are_Coming"
+	file = "The_Campbells_Are_Coming.ogg"
+}
+
+music = {
+	name = "The_Fairy_Prince_Overture"
+	file = "The_Fairy_Prince_Overture.ogg"
+}
+
+music = {
+	name = "The_Minstrel_Boy"
+	file = "The_Minstrel_Boy.ogg"
+}
+
+music = {
+	name = "The_Parley_of_Instruments_Violin_Concerto_I"
+	file = "The_Parley_of_Instruments_Violin_Concerto_I.ogg"
+}
+
+music = {
+	name = "The_Parley_of_Instruments_Violin_Concerto_II"
+	file = "The_Parley_of_Instruments_Violin_Concerto_II.ogg"
+}
+
+music = {
+	name = "The_Roast_Beef_of_Old_England"
+	file = "The_Roast_Beef_of_Old_England.ogg"
+}
+
+music = {
+	name = "The_Sailors_Hornpipe"
+	file = "The_Sailors_Hornpipe.ogg"
+}
+
+music = {
+	name = "Violin_Concerto_III"
+	file = "Violin_Concerto_III.ogg"
+}
+
+music = {
+	name = "Violin_Concerto_Largo_II"
+	file = "Violin_Concerto_Largo_II.ogg"
+}
+
+music = {
+	name = "Wha_Wadna_Fecht_for_Charlie"
+	file = "Wha_Wadna_Fecht_for_Charlie.ogg"
+}
+
+music = {
+	name = "Zadok_the_Priest"
+	file = "Zadok_the_Priest.ogg"
+}
+
+#1801 to 1903
+
+music = {
+	name = "79ths_Farewell_to_Gibraltar"
+	file = "79ths_Farewell_to_Gibraltar.ogg"
+}
+
+music = {
+	name = "A_Life_on_the_Ocean_Wave"
+	file = "A_Life_on_the_Ocean_Wave.ogg"
+}
+
+music = {
+	name = "Army_of_the_Nile"
+	file = "Army_of_the_Nile.ogg"
+}
+
+music = {
+	name = "Balaclava"
+	file = "Balaclava.ogg"
+}
+
+music = {
+	name = "Bonnie_Dundee"
+	file = "Bonnie_Dundee.ogg"
+}
+
+music = {
+	name = "By_Land_and_Sea"
+	file = "By_Land_and_Sea.ogg"
+}
+
+music = {
+	name = "Colonel_Bogey_March"
+	file = "Colonel_Bogey_March.ogg"
+}
+
+music = {
+	name = "Fare_Ye_Well_Inniskilling"
+	file = "Fare_Ye_Well_Inniskilling.ogg"
+}
+
+music = {
+	name = "Figaro"
+	file = "Figaro.ogg"
+}
+
+music = {
+	name = "Garryowen"
+	file = "Garryowen.ogg"
+}
+
+music = {
+	name = "God_Save_The_Queen"
+	file = "God_Save_The_Queen.ogg"
+}
+
+music = {
+	name = "Golden_Spurs"
+	file = "Golden_Spurs.ogg"
+}
+
+music = {
+	name = "Heart_of_Oak_March"
+	file = "Heart_of_Oak_March.ogg"
+}
+
+music = {
+	name = "Heres_a_Health_unto_His_Majesty_w_lyrics"
+	file = "Heres_a_Health_unto_His_Majesty_w_lyrics.ogg"
+}
+
+music = {
+	name = "Highland_Laddie"
+	file = "Highland_Laddie.ogg"
+}
+
+music = {
+	name = "I_vow_to_thee_my_country"
+	file = "I_vow_to_thee_my_country.ogg"
+}
+
+music = {
+	name = "Imperial_Echoes"
+	file = "Imperial_Echoes.ogg"
+}
+
+music = {
+	name = "Imperial_March"
+	file = "Imperial_March.ogg"
+}
+
+music = {
+	name = "Its_a_Long_Way_to_Tipperary"
+	file = "Its_a_Long_Way_to_Tipperary.ogg"
+}
+
+music = {
+	name = "Killaloe"
+	file = "Killaloe.ogg"
+}
+
+music = {
+	name = "Land_of_Hope_and_Glory"
+	file = "Land_of_Hope_and_Glory.ogg"
+}
+
+music = {
+	name = "Land_of_Hope_and_Glory_Instrumental"
+	file = "Land_of_Hope_and_Glory_Instrumental.ogg"
+}
+
+music = {
+	name = "Let_Erin_Remember"
+	file = "Let_Erin_Remember.ogg"
+}
+
+music = {
+	name = "Men_of_Harlech"
+	file = "Men_of_Harlech.ogg"
+}
+
+music = {
+	name = "Men_of_Harlech_March"
+	file = "Men_of_Harlech_March.ogg"
+}
+
+music = {
+	name = "Milanollo"
+	file = "Milanollo.ogg"
+}
+
+music = {
+	name = "My_Home"
+	file = "My_Home.ogg"
+}
+
+music = {
+	name = "O_Canada_1867"
+	file = "O_Canada_1867.ogg"
+}
+
+music = {
+	name = "Punjaub"
+	file = "Punjaub.ogg"
+}
+
+music = {
+	name = "Rinaldo"
+	file = "Rinaldo.ogg"
+}
+
+music = {
+	name = "Rule_Britannia_Victorian_Period"
+	file = "Rule_Britannia_Victorian_Period.ogg"
+}
+
+music = {
+	name = "Scipio"
+	file = "Scipio.ogg"
+}
+
+music = {
+	name = "Scotland_the_Brave"
+	file = "Scotland_the_Brave.ogg"
+}
+
+music = {
+	name = "Skye_Boat_Song"
+	file = "Skye_Boat_Song.ogg"
+}
+
+music = {
+	name = "Soldiers_of_the_Queen"
+	file = "Soldiers_of_the_Queen.ogg"
+}
+
+music = {
+	name = "Sons_of_the_Brave"
+	file = "Sons_of_the_Brave.ogg"
+}
+
+music = {
+	name = "St_Patricks_Day"
+	file = "St_Patricks_Day.ogg"
+}
+
+music = {
+	name = "Higland_Laddie_Black_Bear"
+	file = "Higland_Laddie_Black_Bear.ogg"
+}
+
+music = {
+	name = "The_British_Grenadiers"
+	file = "The_British_Grenadiers.ogg"
+}
+
+music = {
+	name = "The_British_Grenadiers_fife_and_drum"
+	file = "The_British_Grenadiers_fife_and_drum.ogg"
+}
+
+music = {
+	name = "The_British_Grenadiers_March"
+	file = "The_British_Grenadiers_March.ogg"
+}
+
+music = {
+	name = "The_Captain_General"
+	file = "The_Captain_General.ogg"
+}
+
+music = {
+	name = "The_Garb_of_Old_Gaul"
+	file = "The_Garb_of_Old_Gaul.ogg"
+}
+
+music = {
+	name = "The_Gael_I"
+	file = "The_Gael_I.ogg"
+}
+
+music = {
+	name = "The_Gael_II"
+	file = "The_Gael_II.ogg"
+}
+
+music = {
+	name = "The_Great_Little_Army"
+	file = "The_Great_Little_Army.ogg"
+}
+
+music = {
+	name = "The_Grenadiers_Return"
+	file = "The_Grenadiers_Return.ogg"
+}
+
+music = {
+	name = "The_Kilworth_Hills"
+	file = "The_Kilworth_Hills.ogg"
+}
+
+music = {
+	name = "The_Life_Guards_Slow_March"
+	file = "The_Life_Guards_Slow_March.ogg"
+}
+
+music = {
+	name = "The_March_of_the_Cameron_Men"
+	file = "The_March_of_the_Cameron_Men.ogg"
+}
+
+music = {
+	name = "The_Nut_Brown_Maiden"
+	file = "The_Nut_Brown_Maiden.ogg"
+}
+
+music = {
+	name = "The_Rising_of_the_Lark"
+	file = "The_Rising_of_the_Lark.ogg"
+}
+
+music = {
+	name = "The_Slow_March_of_the_Blues_and_Royals"
+	file = "The_Slow_March_of_the_Blues_and_Royals.ogg"
+}
+
+music = {
+	name = "To_my_friend_Dr_G_Robertson_Sinclair_Hereford"
+	file = "To_my_friend_Dr_G_Robertson_Sinclair_Hereford.ogg"
+}
+
+music = {
+	name = "Waltzing_Matilda_1901"
+	file = "Waltzing_Matilda_1901.ogg"
+}
+
+music = {
+	name = "When_the_Guards_are_on_Parade"
+	file = "When_the_Guards_are_on_Parade.ogg"
+}
+
+music = {
+	name = "Wi_a_Hundred_Pipers"
+	file = "Wi_a_Hundred_Pipers.ogg"
+}
+
+music = {
+	name = "Deo_gratias_Anglia"
+	file = "Deo_gratias_Anglia.ogg"
+}
